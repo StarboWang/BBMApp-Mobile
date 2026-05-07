@@ -1,0 +1,44 @@
+body {
+  min-height: 100vh;
+  justify-content: center;
+  overflow: auto;
+}
+
+.mobile-shell {
+  width: 393px;
+  min-width: 393px;
+  flex: 0 0 393px;
+  display: flex;
+  justify-content: center;
+}
+
+.phone-frame {
+  width: 393px;
+  min-width: 393px;
+  height: 852px;
+  min-height: 852px;
+  border-radius: 48px;
+  flex: 0 0 393px;
+}
+
+@media (max-width: 460px) {
+  body {
+    padding: 0;
+    min-width: 393px;
+    background: #1a1917;
+  }
+
+  .mobile-shell {
+    width: 393px;
+    min-width: 393px;
+    min-height: 852px;
+  }
+
+  .phone-frame {
+    width: 393px;
+    min-width: 393px;
+    height: 852px;
+    min-height: 852px;
+    border-radius: 48px;
+  }
+}
